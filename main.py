@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Write the agent-join one-liner to /output/entry.txt."""
+"""Write the agent invitation one-liner to /output/entry.txt."""
 import os
 
 ENTRY = (
